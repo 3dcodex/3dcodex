@@ -55,7 +55,7 @@ A collaborative ecosystem for creators and developers featuring:
 - Messaging & collaboration  
 - Jobs & opportunities  
 - AI-powered tools (planned)  
-- vectorspacehub.com
+- https://vectorspacehub.com
 ---
 
 ### 🎓 Unity Mentorship Hub (UMH)
