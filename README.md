@@ -96,6 +96,12 @@ A mentorship-focused platform helping developers:
 
 ---
 
+## 🧠 AI Skills
+
+- **[Jasmin skill](skills/jasmin/)** — teaches Claude and other skill-capable AI agents to write, debug and verify constant-time Jasmin cryptography code (Arm Cortex-M4). Install instructions inside.
+
+---
+
 ## 📊 GitHub Stats
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=3dcodex&show_icons=true&theme=tokyonight)
