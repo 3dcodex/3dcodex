@@ -1,11 +1,11 @@
 <!-- Header -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:7c3aed&height=200&section=header&text=Hi,%20I'm%20Jeff&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Software%20Engineer%20%E2%80%A2%20Co-founder%20of%20VectorSpace&descAlignY=58&descSize=18" alt="Hi, I'm Jeff" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:7c3aed&height=200&section=header&text=Hi,%20I'm%20Jeff&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Software%20Engineer%20%E2%80%A2%20Founder%20of%20Vector%20Space%20Hub&descAlignY=58&descSize=18" alt="Hi, I'm Jeff" />
 </p>
 
 <p align="center">
   <a href="https://github.com/3dcodex">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=8B5CF6&center=true&vCenter=true&width=600&lines=Building+ecosystems%2C+not+just+applications;Cybersecurity+%26+embedded+security;Game+developer+%E2%80%A2+UI%2FUX+designer;Co-founder+of+VectorSpace" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=8B5CF6&center=true&vCenter=true&width=600&lines=Building+ecosystems%2C+not+just+applications;Founder+of+Vector+Space+Hub;Freelance+web+developer+%26+3D+artist+since+2019;Cybersecurity+%E2%80%A2+constant-time+crypto+%E2%80%A2+Jasmin" alt="Typing SVG" />
   </a>
 </p>
 
@@ -27,18 +27,47 @@
 
 ## 🧠 About me
 
-- 🎓 Software Engineering graduate (ICT University, Yaoundé); now in **Cybersecurity** at the University of Bamenda (CCMC NAHPI)
-- 🚀 **Co-founder of [VectorSpace](https://vectorspacehub.com)**, an ecosystem connecting creators, developers and innovators
-- 🎮 Creator of **[Unity Mentorship Hub](http://unitymentorshiphub.com)**, mentoring aspiring game developers
-- 🔐 Exploring **secure systems**, **embedded security** and **constant-time cryptography**
+- 🚀 **Founder of [Vector Space Hub](https://vectorspacehub.com)**, a live creator ecosystem where 3D artists, game developers, designers, recruiters and mentors meet
+- 💻 **Freelance web developer & 3D artist since 2019**, building sites for clients worldwide (e.g. [Unity Mentorship Hub](http://unitymentorshiphub.com) for a client in Canada)
+- 🔐 **Master’s student in Cybersecurity** at the University of Bamenda (CCMC NAHPI): secure systems, embedded security, constant-time cryptography
+- 🎓 **BSc Software Engineering**, ICT University Yaoundé (2018–2021)
+- 👨‍🏫 Former tutorial assistant at The ICT University (Java, networking, mobile apps, PC hardware) and web/graphic design teacher at Foundation University Institute
+- 🎤 Speaker & event partner at **GitHub Dev Days Yaoundé 2026**, presenting Vector Space
 - ⚡ *“Building ecosystems, not just applications.”*
+
+## 🔭 Currently working on
+
+- 📈 Growing **Vector Space Hub**: the Launch Challenge competition, marketplace, mentorship and jobs
+- 🔐 My Master’s in Cybersecurity: high-assurance cryptography in **Jasmin** on Arm Cortex-M4
+- 🧩 **[jasmin-skill](https://github.com/3dcodex/jasmin-skill)**: an open-source AI skill for writing constant-time crypto
+- 🎮 Game development projects
 
 ## 🛠️ Tech stack
 
+**Languages**
+
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,django,js,ts,react,angular,tailwind,html,css,nodejs,firebase,git,github,vercel,netlify,linux&perline=8&theme=dark" alt="Development" />
-  <br/><br/>
-  <img src="https://skillicons.dev/icons?i=unity,cs,blender,figma,ai,xd,c,vscode&perline=8&theme=dark" alt="Design and games" />
+  <img src="https://skillicons.dev/icons?i=java,js,ts,py,c,cpp,cs,dart,html,css&perline=10&theme=dark" alt="Languages" />
+  <br/>
+  <img src="https://img.shields.io/badge/Jasmin-crypto_language-7c3aed?style=for-the-badge" alt="Jasmin" />
+</p>
+
+**Frameworks & platforms**
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=react,nextjs,angular,flutter,django,nodejs,vite,tailwind,materialui,firebase,vercel,netlify&perline=12&theme=dark" alt="Frameworks" />
+</p>
+
+**3D, games & design**
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=unity,blender,figma,ai,xd&theme=dark" alt="Design and games" />
+</p>
+
+**Tools**
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=git,github,linux,vscode,anaconda&theme=dark" alt="Tools" />
 </p>
 
 ## 🌐 Featured projects
@@ -47,13 +76,13 @@
   <tr>
     <td width="33%" valign="top">
       <h3>🚀 <a href="https://vectorspacehub.com">VectorSpace</a></h3>
-      A creators’ ecosystem: asset marketplace, community, messaging and collaboration, jobs and opportunities, AI tools (planned).
-      <br/><br/><img src="https://img.shields.io/badge/status-in_progress-f59e0b?style=flat-square" />
+      Live creator ecosystem for 3D art, games and software: marketplace, games, jobs, competitions, mentorship and groups. Built with React, Firebase and Stripe.
+      <br/><br/><img src="https://img.shields.io/badge/status-live-22c55e?style=flat-square" />
     </td>
     <td width="33%" valign="top">
       <h3>🎓 <a href="http://unitymentorshiphub.com">Unity Mentorship Hub</a></h3>
-      Mentorship platform helping developers learn game development, connect with mentors and follow structured learning paths.
-      <br/><br/><img src="https://img.shields.io/badge/status-live-22c55e?style=flat-square" />
+      Mentorship website for game developers, built remotely for a client in Canada: mentors, learning paths and community.
+      <br/><br/><img src="https://img.shields.io/badge/client_project-delivered-22c55e?style=flat-square" />
     </td>
     <td width="33%" valign="top">
       <h3>🔐 <a href="https://github.com/3dcodex/jasmin-skill">jasmin-skill</a></h3>
