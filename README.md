@@ -31,7 +31,7 @@
 - 🤖 **Prompt engineer**: building with AI, writing Agent Skills for Claude and other agents; currently learning **model training** and **MCP** (Model Context Protocol)
 - 🚀 **Founder of [Vector Space Hub](https://vectorspacehub.com)**, a live creator ecosystem where 3D artists, game developers, designers, recruiters and mentors meet
 - 💻 **Freelancing since 2019** (web development & 3D art), building sites for clients worldwide (e.g. [Unity Mentorship Hub](http://unitymentorshiphub.com) for a client in Canada)
-- 🔐 **Master’s student in Cybersecurity** at the University of Bamenda (CCMC NAHPI): secure systems, embedded security, constant-time cryptography
+- 🔐 **Master’s student in Cybersecurity** at the University of Bamenda (CCMC NAHPI), learning **embedded security**: STM32 / Arm Cortex-M4, FPGAs with Intel Quartus, constant-time cryptography
 - 🎓 **BSc Software Engineering**, ICT University Yaoundé (2018–2021)
 - 👨‍🏫 Former tutorial assistant at The ICT University (Java, networking, mobile apps, PC hardware) and web/graphic design teacher at Foundation University Institute
 - 🎤 Speaker & event partner at **GitHub Dev Days Yaoundé 2026**, presenting Vector Space
@@ -53,6 +53,8 @@
   <img src="https://skillicons.dev/icons?i=java,js,ts,py,c,cpp,cs,dart,html,css&perline=10&theme=dark" alt="Languages" />
   <br/>
   <img src="https://img.shields.io/badge/Jasmin-crypto_language-7c3aed?style=for-the-badge" alt="Jasmin" />
+  <img src="https://img.shields.io/badge/Verilog%20%2F%20VHDL-basics-1f2937?style=for-the-badge" alt="Verilog / VHDL" />
+  <img src="https://img.shields.io/badge/Arm%20Assembly-basics-0091BD?style=for-the-badge&logo=arm&logoColor=white" alt="Arm assembly" />
 </p>
 
 **Frameworks & platforms**
@@ -74,6 +76,16 @@
   <img src="https://img.shields.io/badge/Agent_Skills-D97757?style=for-the-badge&logo=claude&logoColor=white" />
   <img src="https://img.shields.io/badge/MCP-learning-7c3aed?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Model_training-learning-0ea5e9?style=for-the-badge&logo=pytorch&logoColor=white" />
+</p>
+
+**Embedded & hardware security**
+
+<p align="center">
+  <img src="https://img.shields.io/badge/STM32-03234B?style=for-the-badge&logo=stmicroelectronics&logoColor=white" alt="STM32" />
+  <img src="https://img.shields.io/badge/Arm_Cortex--M4-0091BD?style=for-the-badge&logo=arm&logoColor=white" alt="Arm Cortex-M4" />
+  <img src="https://img.shields.io/badge/Intel_Quartus-0071C5?style=for-the-badge&logo=intel&logoColor=white" alt="Quartus" />
+  <img src="https://img.shields.io/badge/FPGA-555555?style=for-the-badge" alt="FPGA" />
+  <img src="https://img.shields.io/badge/QEMU-FF6600?style=for-the-badge&logo=qemu&logoColor=white" alt="QEMU" />
 </p>
 
 **Tools**
@@ -110,7 +122,7 @@
   <img src="https://streak-stats.demolab.com?user=3dcodex&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 </p>
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=3dcodex&theme=tokyo-night&hide_border=true&area=true" alt="Contribution graph" width="95%" />
+  <img src="https://ghchart.rshah.org/7c3aed/3dcodex" alt="Contribution chart" width="95%" />
 </p>
 <p align="center">
   <a href="https://github.com/users/3dcodex/achievements/pull-shark"><img src="https://img.shields.io/badge/Achievement-Pull_Shark-0ea5e9?style=flat-square&logo=github" /></a>
